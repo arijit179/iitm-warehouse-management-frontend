@@ -1,0 +1,10 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+playwright-report.json
+blob-report/
+.env
+.env.local
+.idea/
+.vscode/
