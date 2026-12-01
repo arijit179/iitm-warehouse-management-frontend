@@ -13,7 +13,7 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [react()],
-    base: '/',
+    base: '/iitm-warehouse-management-frontend/',
     define: {
       "import.meta.env.VITE_API_BASE_URL": JSON.stringify(apiBase),
     },
