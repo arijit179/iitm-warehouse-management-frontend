@@ -13,6 +13,7 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [react()],
+    base: '/',
     define: {
       "import.meta.env.VITE_API_BASE_URL": JSON.stringify(apiBase),
     },
